@@ -1,6 +1,6 @@
 # Hi, I'm Bayram Sanat
 
-Computer Engineering student in Istanbul, focused on **offensive security** and **network security**. I practice on TryHackMe and Hackviser labs, build small security tools in Python and I'm currently preparing for the **CEH v13** exam.
+Computer Engineering student in Çankırı, Türkiye, focused on **offensive security** and **network security**. I practice on TryHackMe and Hackviser labs, build small security tools in Python and I'm currently preparing for the **CEH v13** exam.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bayram%20Sanat-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bayram-sanat-694b42365/)
 
@@ -30,7 +30,7 @@ Computer Engineering student in Istanbul, focused on **offensive security** and 
 
 <br>
 
-İstanbul'da Bilgisayar Mühendisliği öğrencisiyim. Sızma testleri ve ağ güvenliği üzerine çalışıyorum. TryHackMe ve Hackviser laboratuvarlarında düzenli pratik yapıyor, Python ile güvenlik araçları geliştiriyorum. Şu anda CEH v13 sınavına hazırlanıyorum.
+Çankırı'da Bilgisayar Mühendisliği öğrencisiyim. Sızma testleri ve ağ güvenliği üzerine çalışıyorum. TryHackMe ve Hackviser laboratuvarlarında düzenli pratik yapıyor, Python ile güvenlik araçları geliştiriyorum. Şu anda CEH v13 sınavına hazırlanıyorum.
 
 - **TryHackMe:** dünya genelinde ilk %8
 - **Siber Vatan:** siber güvenlik eğitimleri ve projeleri
